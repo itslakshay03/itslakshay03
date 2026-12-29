@@ -2,6 +2,8 @@
 
 Final-year B.Tech IT student at ABES Engineering College, Ghaziabad (2027 batch). I build full-stack web apps and carry them to a live deployment: database schema and row-level security, the UI, auth email, backups.
 
+Find me on [LinkedIn](https://www.linkedin.com/in/lakshayanand0309/).
+
 Two things I am working on: **TuitionDesk**, a fee-management product running live, and **LectraAI**, my research project on lecture intelligence.
 
 ### TuitionDesk: fee management for tuition teachers
